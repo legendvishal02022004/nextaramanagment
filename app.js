@@ -183,9 +183,6 @@
         <p>${data.desc}</p>
         <ul class="check-list">${bulletsHtml}</ul>
         <div class="spotlight-actions">
-          <button type="button" class="btn btn-primary inquiry-trigger" data-open-inquiry="${data.ctaService}">
-            ${data.ctaText}
-          </button>
           <span class="turnaround-note">${data.note}</span>
         </div>
       </div>
@@ -460,7 +457,7 @@
 
   function buildInquiryText({ name, phone, business, service, message }) {
     return [
-      "Hello Nextara Managements,",
+      "Hello nextaramanagement,",
       `Name: ${name}`,
       `Phone: ${phone}`,
       business ? `Business: ${business}` : null,
