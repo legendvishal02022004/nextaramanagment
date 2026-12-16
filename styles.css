@@ -1646,16 +1646,21 @@ button, input, select, textarea {
 }
 
 /* ---------- Portfolio Showcase (Trinetra Academy) ---------- */
-.portfolio-showcase {
+.portfolio-videos-grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 32px;
-  align-items: center;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.portfolio-card {
   background: var(--blue-50);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 28px;
+  padding: 20px;
   box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .portfolio-video-wrap {
@@ -1667,30 +1672,27 @@ button, input, select, textarea {
 
 .portfolio-video {
   width: 100%;
-  max-height: 460px;
+  height: 360px;
+  object-fit: contain;
   display: block;
   background: #000;
 }
 
-.portfolio-details h3 {
-  font-size: 1.45rem;
-  margin-top: 12px;
-  margin-bottom: 10px;
+.portfolio-card-body h3 {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  margin-bottom: 6px;
 }
 
-.portfolio-details > p {
+.portfolio-card-body p {
+  font-size: 0.92rem;
   color: var(--ink-700);
-  margin-bottom: 18px;
 }
 
-.portfolio-details .check-list {
-  grid-template-columns: 1fr;
-  margin-bottom: 22px;
-}
-
-.portfolio-expand-row {
+.portfolio-card-top {
   display: flex;
-  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
   gap: 12px;
 }
 
@@ -1708,7 +1710,7 @@ button, input, select, textarea {
 
   .hero-grid,
   .service-spotlight,
-  .portfolio-showcase,
+  .portfolio-videos-grid,
   .estimator-grid,
   .faq-wrapper,
   .contact-grid {
@@ -1775,8 +1777,8 @@ button, input, select, textarea {
   }
 
   .service-spotlight,
-  .portfolio-showcase {
-    padding: 20px;
+  .portfolio-card {
+    padding: 18px;
   }
 
   .check-list,
