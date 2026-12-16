@@ -1645,6 +1645,55 @@ button, input, select, textarea {
   background: #000;
 }
 
+/* ---------- Portfolio Showcase (Trinetra Academy) ---------- */
+.portfolio-showcase {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 32px;
+  align-items: center;
+  background: var(--blue-50);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.portfolio-video-wrap {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--navy-950);
+  box-shadow: var(--shadow-md);
+}
+
+.portfolio-video {
+  width: 100%;
+  max-height: 460px;
+  display: block;
+  background: #000;
+}
+
+.portfolio-details h3 {
+  font-size: 1.45rem;
+  margin-top: 12px;
+  margin-bottom: 10px;
+}
+
+.portfolio-details > p {
+  color: var(--ink-700);
+  margin-bottom: 18px;
+}
+
+.portfolio-details .check-list {
+  grid-template-columns: 1fr;
+  margin-bottom: 22px;
+}
+
+.portfolio-expand-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 /* ==========================================================================
    Tablet Breakpoint (<= 1024px)
    ========================================================================== */
@@ -1659,6 +1708,7 @@ button, input, select, textarea {
 
   .hero-grid,
   .service-spotlight,
+  .portfolio-showcase,
   .estimator-grid,
   .faq-wrapper,
   .contact-grid {
@@ -1724,8 +1774,9 @@ button, input, select, textarea {
     padding-block: 56px;
   }
 
-  .service-spotlight {
-    padding: 22px;
+  .service-spotlight,
+  .portfolio-showcase {
+    padding: 20px;
   }
 
   .check-list,
