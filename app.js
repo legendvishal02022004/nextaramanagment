@@ -457,7 +457,7 @@
 
   function buildInquiryText({ name, phone, business, service, message }) {
     return [
-      "Hello nextaramanagement,",
+      "Hello Nextara management,",
       `Name: ${name}`,
       `Phone: ${phone}`,
       business ? `Business: ${business}` : null,
